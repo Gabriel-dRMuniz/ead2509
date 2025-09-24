@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApiFut", "ApiFut.csproj", "{AA8A1683-1C90-3D8A-E778-2B2344B03FDD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AA8A1683-1C90-3D8A-E778-2B2344B03FDD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AA8A1683-1C90-3D8A-E778-2B2344B03FDD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AA8A1683-1C90-3D8A-E778-2B2344B03FDD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AA8A1683-1C90-3D8A-E778-2B2344B03FDD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7E771C66-6993-4FA7-B364-4E62D8441657}
+	EndGlobalSection
+EndGlobal

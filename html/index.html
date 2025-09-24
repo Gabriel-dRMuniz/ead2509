@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <title>Gerenciar Ligas e Times</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <h1>Gerenciamento de Ligas e Times</h1>
+  </header>
+
+  <main class="container">
+    <!-- Seção Ligas -->
+    <section class="section-card">
+      <div class="section-header">
+        <h2>Ligas</h2>
+        <button id="btnListarLigas">Listar Todas Ligas</button>
+      </div>
+      <div id="listaLigas" class="list-card"></div>
+
+      <h3>Criar/Atualizar Liga</h3>
+      <form id="ligaForm" class="form-box">
+        <input type="hidden" id="ligaId" />
+        <label for="nomeLiga">Nome da Liga:</label>
+        <input type="text" id="nomeLiga" required />
+        <button type="submit">Salvar Liga</button>
+      </form>
+    </section>
+
+    <!-- Seção Times -->
+    <section class="section-card">
+      <div class="section-header">
+        <h2>Times</h2>
+        <button id="btnListarTimes">Listar Todos Times</button>
+      </div>
+      <div id="listaTimes" class="list-card"></div>
+
+      <h3>Criar/Atualizar Time</h3>
+      <form id="timeForm" class="form-box">
+        <input type="hidden" id="timeId" />
+        <label for="nomeTime">Nome do Time:</label>
+        <input type="text" id="nomeTime" required />
+
+        <label for="ligaSelect">Liga:</label>
+        <select id="ligaSelect" required>
+          <option value="">Selecione uma Liga</option>
+        </select>
+
+        <button type="submit">Salvar Time</button>
+      </form>
+    </section>
+
+    <p id="mensagem" class="mensagem" aria-live="polite"></p>
+  </main>
+
+  <script src="/js/script.js"></script>
+</body>
+</html>
